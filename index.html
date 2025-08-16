@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mood light</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+  <div class="mood-light"></div>
+  <div class="mood-panel">
+  <h3>Choose a Mood:</h3>
+  <button class="mood-btn" data-color="#4a90e2" data-brightness="100" data-saturation="120" style="background:#4a90e2;">Calm</button>
+  <button class="mood-btn" data-color="#ff7f50" data-brightness="130" data-saturation="140" style="background:#ff7f50;">Energetic</button>
+  <button class="mood-btn" data-color="#d64550" data-brightness="90" data-saturation="130" style="background:#d64550;">Romantic</button>
+  <button class="mood-btn" data-color="#8e44ad" data-brightness="80" data-saturation="110" style="background:#8e44ad;">Chill</button>
+  <button class="mood-btn" data-color="#f39c12" data-brightness="110" data-saturation="140" style="background:#f39c12;">Warm</button>
+  <button class="mood-btn" data-color="#16a085" data-brightness="100" data-saturation="130" style="background:#16a085;">Refreshing</button>
+  <button class="mood-btn" data-color="#34495e" data-brightness="70" data-saturation="100" style="background:#34495e;">Mysterious</button>
+</div>
+
+    <div class="controls">
+    <label>
+      Color:
+      <input type="color" id="colorPicker" value="#6c63ff" />
+    </label>
+
+    <label>
+      Brightness:
+      <input type="range" id="brightness" min="0" max="200" value="100" />
+    </label>
+
+    <label>
+      Saturation:
+      <input type="range" id="saturation" min="0" max="200" value="100" />
+    </label>
+
+    <label>
+      Pulsate:
+      <input type="checkbox" id="pulsateToggle" />
+    </label>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
